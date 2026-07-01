@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6s0032/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 真言要決卷第一．第三
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2825.xml
+    old_id: T85n2825
+hash: sha256:911f6d62585644d214c1242a03f3fdc3ba905771303378e4e069805498f0f9f4
